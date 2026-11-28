@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-11-28T14:54:00.631Z",
+  "generatedAt": "2026-11-28T23:13:18.609Z",
   "news": [
+    {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "source": "Francisco Rodrigues",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "highlighted": true,
+      "reason": "Fresh market-moving headline that may influence short-term sentiment."
+    },
+    {
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "source": "Francisco Rodrigues",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "highlighted": false,
+      "reason": "A new headline from the feed with context worth monitoring."
+    },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
       "source": "Francisco Rodrigues",
@@ -13,14 +27,14 @@
       "source": "Stephen Alpher",
       "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
       "highlighted": true,
-      "reason": "Fresh market-moving headline that may influence short-term sentiment."
+      "reason": ""
     },
     {
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
       "source": "Omkar Godbole",
       "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
       "highlighted": false,
-      "reason": "A new headline from the feed with context worth monitoring."
+      "reason": ""
     },
     {
       "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
@@ -55,20 +69,6 @@
       "source": "Olivier Acuna",
       "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
       "highlighted": true,
-      "reason": ""
-    },
-    {
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "source": "Olivier Acuna",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "highlighted": false,
-      "reason": ""
-    },
-    {
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-      "source": "Francisco Rodrigues",
-      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "highlighted": false,
       "reason": ""
     }
   ],
