@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-11-29T05:00:54.177Z",
+  "generatedAt": "2026-11-29T14:52:57.712Z",
   "news": [
+    {
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "source": "Ian Allison",
+      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "highlighted": true,
+      "reason": "Flows and positioning data can change price action quickly."
+    },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "source": "Francisco Rodrigues",
@@ -20,7 +27,7 @@
       "source": "Francisco Rodrigues",
       "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
       "highlighted": false,
-      "reason": "A new headline from the feed with context worth monitoring."
+      "reason": ""
     },
     {
       "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -61,13 +68,6 @@
       "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
       "source": "James Van Straten",
       "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "highlighted": true,
-      "reason": ""
-    },
-    {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "source": "Olivier Acuna",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
       "highlighted": true,
       "reason": ""
     }
