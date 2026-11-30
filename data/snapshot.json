@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-11-29T23:36:34.420Z",
+  "generatedAt": "2026-11-30T05:40:59.840Z",
   "news": [
+    {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "source": "Shaurya Malwa",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "highlighted": false,
+      "reason": "A new headline from the feed with context worth monitoring."
+    },
+    {
+      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "source": "Shaurya Malwa",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "highlighted": true,
+      "reason": "Fresh market-moving headline that may influence short-term sentiment."
+    },
     {
       "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
       "source": "Francisco Rodrigues",
@@ -13,14 +27,14 @@
       "source": "Nikhilesh De",
       "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
       "highlighted": true,
-      "reason": "Macro-sensitive headline that can move risk appetite and BTC sentiment."
+      "reason": ""
     },
     {
       "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
       "source": "Aoyon Ashraf",
       "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
       "highlighted": true,
-      "reason": "Fresh market-moving headline that may influence short-term sentiment."
+      "reason": ""
     },
     {
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
@@ -55,20 +69,6 @@
       "source": "Stephen Alpher",
       "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
       "highlighted": true,
-      "reason": ""
-    },
-    {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "source": "Omkar Godbole",
-      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "highlighted": false,
-      "reason": ""
-    },
-    {
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-      "source": "Olivier Acuna",
-      "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-      "highlighted": false,
       "reason": ""
     }
   ],
