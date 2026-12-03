@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-12-02T14:45:42.808Z",
+  "generatedAt": "2026-12-03T19:12:30.774Z",
   "news": [
     {
-      "title": "Why crypto companies are rushing to get national bank status",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
       "source": "Jesse Hamilton",
-      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-      "highlighted": false,
-      "reason": "A new headline from the feed with context worth monitoring."
-    },
-    {
-      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-      "source": "Krisztian Sandor",
-      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-      "highlighted": false,
-      "reason": "A new headline from the feed with context worth monitoring."
-    },
-    {
-      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-      "source": "Shaurya Malwa",
-      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-      "highlighted": false,
-      "reason": "A new headline from the feed with context worth monitoring."
-    },
-    {
-      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-      "source": "Stephen Alpher",
-      "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
       "highlighted": true,
-      "reason": ""
+      "reason": "Macro-sensitive headline that can move risk appetite and BTC sentiment."
     },
     {
-      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-      "source": "Omkar Godbole",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-      "highlighted": true,
-      "reason": ""
-    },
-    {
-      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
       "source": "Francisco Rodrigues",
-      "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-      "highlighted": false,
-      "reason": ""
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "highlighted": true,
+      "reason": "Fresh market-moving headline that may influence short-term sentiment."
     },
     {
-      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-      "source": "Omkar Godbole",
-      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "source": "Joshua de Vos",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "highlighted": false,
+      "reason": "A new headline from the feed with context worth monitoring."
+    },
+    {
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "source": "Olivier Acuna",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
       "highlighted": true,
       "reason": ""
     },
     {
-      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
       "source": "James Van Straten",
-      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
       "highlighted": true,
       "reason": ""
     },
     {
-      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-      "source": "Omkar Godbole",
-      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-      "highlighted": true,
-      "reason": ""
-    },
-    {
-      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-      "source": "Omkar Godbole",
-      "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "source": "Ian Allison",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
       "highlighted": false,
+      "reason": ""
+    },
+    {
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "source": "Olivier Acuna",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "highlighted": false,
+      "reason": ""
+    },
+    {
+      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+      "source": "Omkar Godbole",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "highlighted": true,
+      "reason": ""
+    },
+    {
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "source": "Shaurya Malwa",
+      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "highlighted": false,
+      "reason": ""
+    },
+    {
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "source": "Oliver Knight",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "highlighted": true,
       "reason": ""
     }
   ],
